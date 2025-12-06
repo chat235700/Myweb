@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://apps.bdimg.com/libs/jquerymobile/1.4.5/jquery.mobile-1.4.5.min.css"
+    />
+    <script src="https://apps.bdimg.com/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="https://apps.bdimg.com/libs/jquerymobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <meta charset="utf-8" />
+    <meta name="Mickey-Sabaria" content="width=device-width" />
+    <title>Management</title>
+    <style>
+      body {
+        margin: 0;
+      }
+    </style>
+    <script>
+      function addBorder() {
+        document.getElementById("Trip").border = "2";
+      }
+    </script>
+  </head>
+
+  <body>
+    <div data-role="page" id="pageone">
+      <div data-role="header">
+        <h1>Three Areas of Business Law</h1>
+      </div>
+
+      <div data-role="main" class="ui-content">
+        <p>欢迎! 点击以下链接跳转到第二，三个页面。</p>
+        <a href="#pagetwo">跳转到第二个页面</a>
+        <a href="#pagethree">跳转到第三个页面</a>
+
+        <p>Hello, World, I'm Mickey</p>
+        <h1>I'm HEAD 1 First Level Heading Content</h1>
+        <kwc style="background: red; font-size: 30px;">custom tag</kwc>
+        <kwc style="background: red; display: block">custom tag</kwc>
+        <p style="background: green">default style</p>
+        <p style="background: green">default style</p>
+
+        <hezi1 style="background: green">Box1</hezi1>
+        <hezi2
+          style="
+            width: 200px;
+            height: 50px;
+            background: red;
+            display: block;
+            margin: 30px;
+            border: 5px solid black;
+            padding: 20px;
+          "
+          >Box2</hezi2
+        >
+        <hezi3
+          style="
+            width: 200px;
+            height: 50px;
+            background: blue;
+            display: block;
+            margin: 80px;
+            border: 10px solid yellow;
+            padding: 20px;
+          "
+          >Box2</hezi3
+        >
+      </div>
+
+      <div data-role="footer">
+        <h1>底部文本</h1>
+      </div>
+    </div>
+  </body>
+
+  <body>
+    <div data-role="page" id="pagetwo">
+      <div data-role="header">
+        <h1>欢迎来到我的主页</h1>
+      </div>
+
+      <div
+        data-role="main"
+        class="ui-content"
+        style="background-color: #500000; text-align: centre; padding: 40px"
+      >
+        <p>这是第二个页面。点击以下链接跳转到第一个页面。</p>
+        <a href="#pageone">跳转到第一个页面</a>
+        <a href="#pagethree">跳转到第三个页面</a>
+        <p>
+          一个图像: <img id="Trip" src=http://www.runoob.com/images/pulpit.jpg"
+          alt="Norwegian Mountain Trip" width="600" height="400" style=border:
+          10px solid black>
+          <br />
+          <input type="button" onclick="addBorder()" value="Add border" />
+        </p>
+        <br />
+      </div>
+      <div
+        style="color: red; text-align: center; max-width: 3000px; margin: 3opx auto; padding: 15px; line height: 1.7;"
+      >
+        <h1>Body</h1>
+        <h2>Body</h2>
+        <h3>Body</h3>
+        <h4>Body</h4>
+        <p>Body</p>
+      </div>
+      <div
+        style="
+          background-color: #ff00ff;
+          text-align: centre;
+          padding: 40px;
+          font-size: 40px;
+        "
+      >
+        <p>A bagpacker is climbing a mountain</p>
+        <a href="http://www.runoob.com/images/pulpit.jpg">Picture Link</a>
+      </div>
+
+      <div data-role="footer">
+        <h1>底部文本</h1>
+      </div>
+    </div>
+  </body>
+
+  <body>
+    <div data-role="page" id="pagethree">
+      <div data-role="header">
+        <h1>欢迎来到我的主页</h1>
+      </div>
+
+      <div
+        data-role="main"
+        class="ui-content"
+        style="background-color: #4f1d87; text-align: centre; padding: 40px"
+      >
+        <p>这是第二个页面。点击以下链接跳转到第一个页面。</p>
+        <a href="#pageone">跳转到第一个页面</a>
+        <a href="#pagetwo">跳转到第二个页面</a>
+      </div>
+      <div>
+        <p>This is the third page</p>
+      </div>
+
+      <div data-role="footer">
+        <h1>底部文本</h1>
+      </div>
+    </div>
+  </body>
+</html>
